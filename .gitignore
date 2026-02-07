@@ -1,0 +1,6 @@
+# [TRACE: STYLE_GUIDE.md]
+/_build/
+/deps/
+.env
+*.ez
+.elixir_ls/
